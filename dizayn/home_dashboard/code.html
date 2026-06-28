@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html class="light" lang="uz"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        /* Custom transitions for segmented control */
+        .segmented-transition {
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        /* Glassmorphism for the floating pill */
+        .glass-pill {
+            background: rgba(36, 161, 222, 0.95);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#00344c",
+                        "surface-bright": "#f8f9fd",
+                        "secondary": "#585f66",
+                        "surface": "#f8f9fd",
+                        "surface-dim": "#d9dade",
+                        "on-tertiary-container": "#462a00",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#855400",
+                        "inverse-primary": "#86cfff",
+                        "tertiary-fixed-dim": "#ffb95d",
+                        "primary-fixed-dim": "#86cfff",
+                        "on-surface": "#191c1f",
+                        "surface-container-high": "#e7e8ec",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#dce3eb",
+                        "secondary-container": "#dce3eb",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "primary-container": "#24a1de",
+                        "surface-variant": "#e1e2e6",
+                        "primary": "#00658f",
+                        "on-secondary-fixed-variant": "#40484e",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#bec8d1",
+                        "on-primary-fixed": "#001e2e",
+                        "surface-container-low": "#f2f3f7",
+                        "background": "#f8f9fd",
+                        "tertiary-fixed": "#ffddb7",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "on-secondary-container": "#5e656c",
+                        "inverse-surface": "#2e3134",
+                        "primary-fixed": "#c8e6ff",
+                        "outline": "#6f7881",
+                        "inverse-on-surface": "#eff1f5",
+                        "on-surface-variant": "#3e4850",
+                        "tertiary-container": "#d18812",
+                        "surface-container": "#edeef2",
+                        "on-secondary-fixed": "#151c22",
+                        "on-background": "#191c1f",
+                        "surface-container-highest": "#e1e2e6",
+                        "on-tertiary-fixed": "#2a1700",
+                        "secondary-fixed-dim": "#c0c7cf",
+                        "surface-tint": "#00658f",
+                        "on-primary-fixed-variant": "#004c6d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "page-margin": "16px",
+                        "stack-gap-sm": "8px",
+                        "stack-gap-lg": "24px",
+                        "container-padding": "20px",
+                        "stack-gap-md": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Inter"],
+                        "display-currency": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.5px", "fontWeight": "700"}],
+                        "display-currency": ["40px", {"lineHeight": "48px", "letterSpacing": "-1px", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["22px", {"lineHeight": "28px", "fontWeight": "700"}],
+                        "body-lg": ["17px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-md": ["15px", {"lineHeight": "20px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-low min-h-screen pb-32">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-surface/80 backdrop-blur-md px-page-margin h-14 flex items-center justify-between">
+<div class="flex-shrink-0">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A professional close-up headshot of a friendly young man with a slight smile, wearing business casual attire. The background is a soft, out-of-focus modern office setting with cool blue and white tones, matching a high-trust corporate fintech aesthetic. The lighting is bright and even, highlighting clear skin and a dependable look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTtjshZQ0HXV8-OZ4nUPi0jvydVwFabBzzPVBQm2q5qbe4Get6iDqBUMqKoiEObNlz7eCwT1gG00OSKCap4GOTZ0GX9vwJT-RnpbsqZ3SdmWD_-NpqU2EGy0EZ10-NevHu-tkBKFC8Us2ag5kKJgd9Jf_Kf3Nprz_YTvCMpONu3koCU96OhftYXlEmKr09Zc4ix1Y-1dEq037nGQskhEUvNzyU349zQHd6mHKJrsnKEJpYnWrLFCI"/>
+</div>
+</div>
+<!-- Segmented Toggle -->
+<div class="bg-surface-container-high p-1 rounded-full flex items-center w-48">
+<button class="flex-1 text-center py-1 rounded-full text-label-caps font-label-caps bg-primary-container text-on-primary-container shadow-sm segmented-transition">
+                Stars
+            </button>
+<button class="flex-1 text-center py-1 rounded-full text-label-caps font-label-caps text-on-surface-variant hover:text-on-surface transition-colors">
+                Premium
+            </button>
+</div>
+<div class="flex-shrink-0 flex items-center justify-center w-8 h-8 text-on-surface-variant active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[24px]">language</span>
+</div>
+</header>
+<main class="mt-stack-gap-md space-y-stack-gap-md px-page-margin">
+<!-- Bright Green Banner -->
+<section class="bg-[#2ecc71] rounded-xl p-4 flex items-center justify-between active:opacity-90 transition-opacity">
+<div class="flex flex-col">
+<h2 class="font-headline-md text-[17px] text-white leading-tight">Naqd pul bilan ham olishingiz mumkin</h2>
+<p class="font-body-md text-[14px] text-white/90">Paynet terminal orqali</p>
+</div>
+<div class="bg-white/20 p-1.5 rounded-full">
+<span class="material-symbols-outlined text-white text-[20px]">chevron_right</span>
+</div>
+</section>
+<!-- Large White Hero Card -->
+<div class="bg-surface-container-lowest rounded-[20px] p-container-padding shadow-[0px_4px_12px_rgba(0,0,0,0.05)] flex flex-col items-center text-center">
+<div class="w-20 h-20 mb-4 flex items-center justify-center bg-tertiary-fixed rounded-full shadow-inner">
+<span class="material-symbols-outlined text-[48px] text-tertiary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2">Telegram Stars</h1>
+<p class="font-body-md text-on-surface-variant mb-stack-gap-lg max-w-[280px]">
+                O'zingiz yoki yaqinlaringiz uchun Stars balansini to'ldiring.
+            </p>
+<button class="w-full bg-primary-container text-on-primary-container font-headline-md text-headline-md py-4 rounded-xl active:scale-[0.98] transition-transform flex items-center justify-center gap-2">
+                Stars olish
+            </button>
+</div>
+<!-- Decorative Info Cards (Optional, but adds to "iOS/Fintech" quality) -->
+<div class="grid grid-cols-2 gap-stack-gap-sm">
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-[0px_4px_12px_rgba(0,0,0,0.05)]">
+<span class="material-symbols-outlined text-primary mb-2">bolt</span>
+<p class="font-label-caps text-on-surface-variant text-[11px]">TEZKOR</p>
+<p class="font-headline-md text-[15px] text-on-surface leading-tight">Instant tushum</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-[0px_4px_12px_rgba(0,0,0,0.05)]">
+<span class="material-symbols-outlined text-tertiary-container mb-2">verified_user</span>
+<p class="font-label-caps text-on-surface-variant text-[11px]">XAVFSIZ</p>
+<p class="font-headline-md text-[15px] text-on-surface leading-tight">Rasmiy servis</p>
+</div>
+</div>
+</main>
+<!-- Floating Payment Pill -->
+<div class="fixed bottom-24 left-0 right-0 px-page-margin z-40">
+<div class="glass-pill rounded-full py-3 px-5 flex items-center justify-between text-white shadow-xl animate-bounce-subtle">
+<div class="flex items-center gap-3">
+<div class="bg-white/20 p-1.5 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px] animate-pulse">sync</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[11px] font-label-caps text-white/80 uppercase tracking-wider">To'lov kutilmoqda</span>
+<span class="text-[14px] font-bold">50 Stars · 12 999 so'm</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 w-full z-50 bg-surface-container-lowest dark:bg-surface-container rounded-t-xl shadow-[0px_-4px_12px_rgba(0,0,0,0.05)] flex justify-around items-center px-2 py-3 pb-safe">
+<button class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-caps text-label-caps">Asosiy</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-secondary-container transition-colors rounded-full active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined">group</span>
+<span class="font-label-caps text-label-caps">Referral</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-secondary-container transition-colors rounded-full active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="font-label-caps text-label-caps">Wallet</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-secondary-container transition-colors rounded-full active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined">history</span>
+<span class="font-label-caps text-label-caps">History</span>
+</button>
+</nav>
+<script>
+        // Simple micro-interaction for the segmented control
+        const segments = document.querySelectorAll('.segmented-transition');
+        // This is a mockup logic; in a real app, state management would handle this.
+        
+        // Add subtle bounce animation to floating pill
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes bounce-subtle {
+                0%, 100% { transform: translateY(0); }
+                50% { transform: translateY(-4px); }
+            }
+            .animate-bounce-subtle {
+                animation: bounce-subtle 3s infinite ease-in-out;
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body></html>

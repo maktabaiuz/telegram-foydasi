@@ -1,0 +1,14 @@
+{
+  "name": "starshop-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently --kill-others --names \"SERVER,WEBAPP\" --prefix-colors \"blue,green\" \"npm run dev:server\" \"npm run dev:web\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:web": "npm --prefix webapp run dev",
+    "install:all": "npm install && npm --prefix server install && npm --prefix webapp install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

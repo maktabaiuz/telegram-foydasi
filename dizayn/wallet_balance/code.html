@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html lang="uz"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#00344c",
+                    "surface-bright": "#f8f9fd",
+                    "secondary": "#585f66",
+                    "surface": "#f8f9fd",
+                    "surface-dim": "#d9dade",
+                    "on-tertiary-container": "#462a00",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#855400",
+                    "inverse-primary": "#86cfff",
+                    "tertiary-fixed-dim": "#ffb95d",
+                    "primary-fixed-dim": "#86cfff",
+                    "on-surface": "#191c1f",
+                    "surface-container-high": "#e7e8ec",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#ba1a1a",
+                    "secondary-fixed": "#dce3eb",
+                    "secondary-container": "#dce3eb",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "primary-container": "#24a1de",
+                    "surface-variant": "#e1e2e6",
+                    "primary": "#00658f",
+                    "on-secondary-fixed-variant": "#40484e",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#bec8d1",
+                    "on-primary-fixed": "#001e2e",
+                    "surface-container-low": "#f2f3f7",
+                    "background": "#f8f9fd",
+                    "tertiary-fixed": "#ffddb7",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "on-secondary-container": "#5e656c",
+                    "inverse-surface": "#2e3134",
+                    "primary-fixed": "#c8e6ff",
+                    "outline": "#6f7881",
+                    "inverse-on-surface": "#eff1f5",
+                    "on-surface-variant": "#3e4850",
+                    "tertiary-container": "#d18812",
+                    "surface-container": "#edeef2",
+                    "on-secondary-fixed": "#151c22",
+                    "on-background": "#191c1f",
+                    "surface-container-highest": "#e1e2e6",
+                    "on-tertiary-fixed": "#2a1700",
+                    "secondary-fixed-dim": "#c0c7cf",
+                    "surface-tint": "#00658f",
+                    "on-primary-fixed-variant": "#004c6d",
+                    "success-green": "#28C76F"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "12px",
+                    "2xl": "20px",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "page-margin": "16px",
+                    "stack-gap-sm": "8px",
+                    "stack-gap-lg": "24px",
+                    "container-padding": "20px",
+                    "stack-gap-md": "16px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Inter"],
+                    "display-currency": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.5px", "fontWeight": "700"}],
+                    "display-currency": ["40px", {"lineHeight": "48px", "letterSpacing": "-1px", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["22px", {"lineHeight": "28px", "fontWeight": "700"}],
+                    "body-lg": ["17px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-md": ["15px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #F2F3F7;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .active-chip {
+            background-color: #24A1DE;
+            color: white;
+        }
+        .inactive-chip {
+            background-color: #E8E9ED;
+            color: #3E4850;
+        }
+        .glass-effect {
+            backdrop-filter: blur(8px);
+            background: rgba(255, 255, 255, 0.8);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-background antialiased pb-32">
+<!-- Top App Bar -->
+<header class="bg-surface dark:bg-background w-full sticky top-0 z-50 flex justify-between items-center px-page-margin h-14">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-primary">arrow_back_ios</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-primary">Hamyon</h1>
+</div>
+<button class="hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-primary">account_circle</span>
+</button>
+</header>
+<main class="px-page-margin pt-4 flex flex-col gap-stack-lg">
+<!-- Hero Balance Card -->
+<section class="bg-success-green rounded-2xl p-container-padding text-white shadow-lg relative overflow-hidden flex flex-col gap-4">
+<div class="flex justify-between items-start z-10">
+<div>
+<p class="font-label-caps text-label-caps opacity-90 tracking-wider">MAVJUD BALANS</p>
+<h2 class="font-display-currency text-display-currency mt-1">0 so'm</h2>
+</div>
+<div class="bg-white/20 p-3 rounded-xl">
+<span class="material-symbols-outlined text-[32px]">account_balance_wallet</span>
+</div>
+</div>
+<!-- Decorative circle -->
+<div class="absolute -right-10 -bottom-10 w-40 h-40 bg-white/10 rounded-full"></div>
+</section>
+<!-- Telegram ID Block -->
+<section class="bg-surface-container-low rounded-2xl p-container-padding flex flex-col items-center text-center gap-3">
+<p class="text-on-surface-variant font-body-md">
+                Sizning Telegram ID'ingiz — Paynet terminaliga kiriting
+            </p>
+<div class="font-headline-lg text-headline-lg text-on-surface tracking-[0.1em]">
+                635 · 551 · 64 · 51
+            </div>
+<button class="text-primary font-label-caps text-label-caps flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+                NUSXA OLISH
+            </button>
+</section>
+<!-- Paynet Info Card -->
+<section class="bg-white rounded-2xl overflow-hidden shadow-[0px_4px_12px_rgba(0,0,0,0.05)]">
+<div class="h-40 bg-cover bg-center w-full" data-alt="A clean, professional photograph of a modern Paynet payment terminal located in a bright, modern Uzbek supermarket setting. The lighting is soft and natural, emphasizing the sleek green branding of the terminal. The surrounding environment is minimalist with soft-focus aisles, reinforcing a high-trust financial services aesthetic with corporate teal and white colors." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDNnMWZNf8w36aze4snpwaCnd16T-Wx8MBnrqmaMTAE05a2TbBWomedgHHGPdIW_6opaeE98ORq89sJOuOwih1hjMaAptl8sABDV0T6xxr3mC6KPl2jW9txv9FQwcT0lqwTpDhXZhbxnrYopc92Q9lqctqUnDP37yTyuS9qvdE1Ryou_CEJwj2y6onKE9ZINqjg4p6huSboWQfphIpqnTDOqkDBaulN93s6wTI5fBY1tNUHkDGwIMw')"></div>
+<div class="p-container-padding flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<div class="bg-primary/10 p-2 rounded-full">
+<span class="material-symbols-outlined text-primary">add_circle</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface text-[17px]">Paynet orqali to'ldirish</h3>
+<p class="text-on-surface-variant text-[13px] leading-tight">Istalgan terminalda naqd yoki karta orqali</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Filter Chips -->
+<section class="flex gap-2 overflow-x-auto no-scrollbar py-2">
+<button class="active-chip px-5 py-2 rounded-full font-label-caps text-label-caps transition-all active:scale-95">Hammasi</button>
+<button class="inactive-chip px-5 py-2 rounded-full font-label-caps text-label-caps transition-all active:scale-95">Kirimlar</button>
+<button class="inactive-chip px-5 py-2 rounded-full font-label-caps text-label-caps transition-all active:scale-95">Chiqimlar</button>
+</section>
+<!-- Empty State -->
+<section class="flex flex-col items-center justify-center py-12 gap-4 text-center">
+<div class="w-20 h-20 bg-surface-container-high rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-outline text-[40px]">history</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-outline">Hali tranzaksiyalar yo'q</h4>
+<p class="text-on-surface-variant text-body-md mt-1">Sizning barcha operatsiyalaringiz shu yerda ko'rinadi</p>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl bg-surface-container-lowest dark:bg-surface-container shadow-[0px_-4px_12px_rgba(0,0,0,0.05)] flex justify-around items-center px-2 py-3 pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-secondary-container transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-caps text-label-caps mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-secondary-container transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-label-caps text-label-caps mt-1">Referral</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-on-primary-fixed-variant text-on-primary-container dark:text-primary-fixed rounded-full px-4 py-1 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+<span class="font-label-caps text-label-caps mt-1">Wallet</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-secondary-container transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="font-label-caps text-label-caps mt-1">History</span>
+</a>
+</nav>
+<script>
+        // Simple Interaction for Filter Chips
+        document.querySelectorAll('button[class*="-chip"]').forEach(chip => {
+            chip.addEventListener('click', function() {
+                document.querySelectorAll('button[class*="-chip"]').forEach(c => {
+                    c.classList.remove('active-chip');
+                    c.classList.add('inactive-chip');
+                });
+                this.classList.add('active-chip');
+                this.classList.remove('inactive-chip');
+            });
+        });
+
+        // Floating Micro-Interaction for the ID copy
+        const copyBtn = document.querySelector('button.text-primary');
+        copyBtn.addEventListener('click', () => {
+            const originalHtml = copyBtn.innerHTML;
+            copyBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">check_circle</span> SAQLANDI!';
+            setTimeout(() => {
+                copyBtn.innerHTML = originalHtml;
+            }, 2000);
+        });
+    </script>
+</body></html>

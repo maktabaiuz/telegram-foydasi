@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+
+<html class="light" lang="uz"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+            background-color: #f8f9fd; /* surface-bright from config */
+        }
+        .ios-divider {
+            height: 0.5px;
+            background-color: #e1e2e6; /* outline-variant */
+            margin-left: 56px;
+        }
+        .ios-divider-full {
+            height: 0.5px;
+            background-color: #e1e2e6;
+            width: 100%;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .safe-area-bottom {
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-container": "#00344c",
+                      "surface-bright": "#f8f9fd",
+                      "secondary": "#585f66",
+                      "surface": "#f8f9fd",
+                      "surface-dim": "#d9dade",
+                      "on-tertiary-container": "#462a00",
+                      "on-secondary": "#ffffff",
+                      "tertiary": "#855400",
+                      "inverse-primary": "#86cfff",
+                      "tertiary-fixed-dim": "#ffb95d",
+                      "primary-fixed-dim": "#86cfff",
+                      "on-surface": "#191c1f",
+                      "surface-container-high": "#e7e8ec",
+                      "surface-container-lowest": "#ffffff",
+                      "error": "#ba1a1a",
+                      "secondary-fixed": "#dce3eb",
+                      "secondary-container": "#dce3eb",
+                      "on-tertiary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "primary-container": "#24a1de",
+                      "surface-variant": "#e1e2e6",
+                      "primary": "#00658f",
+                      "on-secondary-fixed-variant": "#40484e",
+                      "on-primary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "on-error-container": "#93000a",
+                      "outline-variant": "#bec8d1",
+                      "on-primary-fixed": "#001e2e",
+                      "surface-container-low": "#f2f3f7",
+                      "background": "#f8f9fd",
+                      "tertiary-fixed": "#ffddb7",
+                      "on-tertiary-fixed-variant": "#653e00",
+                      "on-secondary-container": "#5e656c",
+                      "inverse-surface": "#2e3134",
+                      "primary-fixed": "#c8e6ff",
+                      "outline": "#6f7881",
+                      "inverse-on-surface": "#eff1f5",
+                      "on-surface-variant": "#3e4850",
+                      "tertiary-container": "#d18812",
+                      "surface-container": "#edeef2",
+                      "on-secondary-fixed": "#151c22",
+                      "on-background": "#191c1f",
+                      "surface-container-highest": "#e1e2e6",
+                      "on-tertiary-fixed": "#2a1700",
+                      "secondary-fixed-dim": "#c0c7cf",
+                      "surface-tint": "#00658f",
+                      "on-primary-fixed-variant": "#004c6d"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "page-margin": "16px",
+                      "stack-gap-sm": "8px",
+                      "stack-gap-lg": "24px",
+                      "container-padding": "20px",
+                      "stack-gap-md": "16px"
+              },
+              "fontFamily": {
+                      "headline-lg": ["Inter"],
+                      "display-currency": ["Inter"],
+                      "label-caps": ["Inter"],
+                      "headline-lg-mobile": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "body-md": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.5px", "fontWeight": "700"}],
+                      "display-currency": ["40px", {"lineHeight": "48px", "letterSpacing": "-1px", "fontWeight": "700"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["22px", {"lineHeight": "28px", "fontWeight": "700"}],
+                      "body-lg": ["17px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-md": ["15px", {"lineHeight": "20px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-bright text-on-surface">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-surface dark:bg-background flex justify-between items-center px-page-margin h-14 w-full">
+<button class="active:scale-95 transition-transform hover:opacity-80 transition-opacity p-2 -ml-2">
+<span class="material-symbols-outlined text-primary text-[28px]">chevron_left</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-primary">Profil</h1>
+<button class="active:scale-95 transition-transform hover:opacity-80 transition-opacity p-2 -mr-2">
+<span class="material-symbols-outlined text-primary">edit</span>
+</button>
+</header>
+<main class="flex flex-col gap-stack-lg pb-24">
+<!-- Header: Profile Identity -->
+<section class="flex flex-col items-center pt-6 px-page-margin">
+<div class="relative mb-4 group cursor-pointer">
+<div class="w-24 h-24 rounded-full border-2 border-primary-container p-1 bg-surface-container-lowest">
+<img class="w-full h-full rounded-full object-cover shadow-sm" data-alt="A professional, minimalist studio portrait of a young Uzbek business person against a clean, soft grey background. The lighting is bright and high-key, emphasizing a light-mode corporate aesthetic. The subject wears a sharp navy blazer, reflecting trust and modern professionalism. The image has a high-end, clean-cut feel consistent with premium financial service branding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxfkxKWLIayRVJOmiLbQETPSBJGhcGE_j5UcPIbZ6uzo2OksLoFVCS1IiVk4tFVPTvpvfKJVVv7bQa0V-nPxE9_l0PeEBMTfhH1g6QBvr8sIjZP1Y3cVJbWeAdDgsjBH0k8I82xzfOuU20pKtpBLhWnbQ-VwjP1vRprR1jP_eOpMzMRvDw_5woEm1IzOwTGrQtMFwPO1RcO4u74lAnFasQwm3huun4FO7qRYOBLipJG6NYYiQPpPs"/>
+</div>
+<div class="absolute bottom-0 right-0 bg-primary text-on-primary rounded-full p-1.5 border-4 border-surface-bright active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[16px]">photo_camera</span>
+</div>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Azizbek Rakhimov</h2>
+<span class="font-body-md text-body-md text-outline">@aziz_rakhimov</span>
+</section>
+<!-- Stats Grid: Bonus & Friends -->
+<section class="grid grid-cols-2 gap-stack-md px-page-margin">
+<div class="bg-surface-container-lowest p-container-padding rounded-xl shadow-[0px_4px_12px_rgba(0,0,0,0.05)] flex flex-col gap-1 active:scale-[0.98] transition-transform">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-label-caps text-label-caps text-outline uppercase">Bonus Stars</span>
+</div>
+<div class="flex items-end gap-1">
+<span class="font-headline-md text-headline-md text-on-surface">0</span>
+<span class="font-body-md text-body-md text-outline pb-0.5">Yulduzlar</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-container-padding rounded-xl shadow-[0px_4px_12px_rgba(0,0,0,0.05)] flex flex-col gap-1 active:scale-[0.98] transition-transform">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">group</span>
+<span class="font-label-caps text-label-caps text-outline uppercase">Do'stlar</span>
+</div>
+<div class="flex items-end gap-1">
+<span class="font-headline-md text-headline-md text-on-surface">0</span>
+<span class="font-body-md text-body-md text-outline pb-0.5">ta</span>
+</div>
+</div>
+</section>
+<!-- Main Settings Group -->
+<section class="px-page-margin">
+<div class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_12px_rgba(0,0,0,0.05)] overflow-hidden">
+<!-- Row: Til -->
+<div class="flex items-center justify-between p-4 active:bg-surface-container transition-colors cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 flex items-center justify-center rounded-lg bg-surface-container-low text-primary group-active:scale-90 transition-transform">
+<span class="material-symbols-outlined">language</span>
+</div>
+<span class="font-body-lg text-body-lg text-on-surface">Til</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-body-md text-body-md text-outline">O'zbekcha</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</div>
+<div class="ios-divider"></div>
+<!-- Row: To'lov usuli -->
+<div class="flex items-center justify-between p-4 active:bg-surface-container transition-colors cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 flex items-center justify-center rounded-lg bg-surface-container-low text-primary group-active:scale-90 transition-transform">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<span class="font-body-lg text-body-lg text-on-surface">To'lov usuli</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-body-md text-body-md text-outline">Paynet</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</div>
+<div class="ios-divider"></div>
+<!-- Row: Yordam -->
+<div class="flex items-center justify-between p-4 active:bg-surface-container transition-colors cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 flex items-center justify-center rounded-lg bg-surface-container-low text-primary group-active:scale-90 transition-transform">
+<span class="material-symbols-outlined">help</span>
+</div>
+<span class="font-body-lg text-body-lg text-on-surface">Yordam</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-body-md text-body-md text-primary">@support</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</div>
+<div class="ios-divider"></div>
+<!-- Row: Yangiliklar -->
+<div class="flex items-center justify-between p-4 active:bg-surface-container transition-colors cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 flex items-center justify-center rounded-lg bg-surface-container-low text-primary group-active:scale-90 transition-transform">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<span class="font-body-lg text-body-lg text-on-surface">Yangiliklar kanali</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-body-md text-body-md text-primary">@channel</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Documents Group -->
+<section class="px-page-margin">
+<div class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_12px_rgba(0,0,0,0.05)] overflow-hidden">
+<div class="flex items-center justify-between p-4 active:bg-surface-container transition-colors cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 flex items-center justify-center rounded-lg bg-surface-container-low text-outline group-active:scale-90 transition-transform">
+<span class="material-symbols-outlined">description</span>
+</div>
+<span class="font-body-lg text-body-lg text-on-surface">Ommaviy oferta</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">open_in_new</span>
+</div>
+</div>
+</section>
+<!-- Logout Section -->
+<section class="px-page-margin pt-2">
+<button class="w-full py-4 text-center text-error font-body-lg active:opacity-60 transition-opacity">
+                Hisobdan chiqish
+            </button>
+</section>
+</main>
+<!-- Bottom Navigation Bar (Shell) -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl bg-surface-container-lowest dark:bg-surface-container shadow-[0px_-4px_12px_rgba(0,0,0,0.05)] flex justify-around items-center px-2 py-3 pb-safe">
+<div class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-secondary-container dark:hover:bg-on-secondary-fixed-variant transition-all active:scale-90">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<span class="font-label-caps text-label-caps mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-secondary-container dark:hover:bg-on-secondary-fixed-variant transition-all active:scale-90">
+<span class="material-symbols-outlined text-[24px]">group</span>
+<span class="font-label-caps text-label-caps mt-1">Referral</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-secondary-container dark:hover:bg-on-secondary-fixed-variant transition-all active:scale-90">
+<span class="material-symbols-outlined text-[24px]">account_balance_wallet</span>
+<span class="font-label-caps text-label-caps mt-1">Wallet</span>
+</div>
+<!-- Active Tab: Profile (History is close enough/placeholder for the 4th tab in JSON) -->
+<div class="flex flex-col items-center justify-center bg-primary-container dark:bg-on-primary-fixed-variant text-on-primary-container dark:text-primary-fixed rounded-full px-4 py-1 active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-caps text-label-caps mt-1">Profile</span>
+</div>
+</nav>
+<!-- Atmospheric Micro-interaction Script -->
+<script>
+        document.querySelectorAll('.active\\:bg-surface-container').forEach(item => {
+            item.addEventListener('touchstart', function() {
+                this.classList.add('bg-surface-container');
+            });
+            item.addEventListener('touchend', function() {
+                setTimeout(() => {
+                    this.classList.remove('bg-surface-container');
+                }, 100);
+            });
+        });
+
+        // Simple haptic-like scale effect for all interactive elements
+        const tapElements = document.querySelectorAll('.active\\:scale-95, .active\\:scale-90, .active\\:scale-\\[0\\.98\\]');
+        tapElements.forEach(el => {
+            el.addEventListener('touchstart', () => {
+                el.style.transition = 'transform 0.1s cubic-bezier(0.4, 0, 0.2, 1)';
+            });
+        });
+    </script>
+</body></html>

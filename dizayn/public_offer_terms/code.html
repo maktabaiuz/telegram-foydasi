@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="light" lang="uz"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Ommaviy oferta - StarShop</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#00344c",
+                    "surface-bright": "#f8f9fd",
+                    "secondary": "#585f66",
+                    "surface": "#f8f9fd",
+                    "surface-dim": "#d9dade",
+                    "on-tertiary-container": "#462a00",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#855400",
+                    "inverse-primary": "#86cfff",
+                    "tertiary-fixed-dim": "#ffb95d",
+                    "primary-fixed-dim": "#86cfff",
+                    "on-surface": "#191c1f",
+                    "surface-container-high": "#e7e8ec",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#ba1a1a",
+                    "secondary-fixed": "#dce3eb",
+                    "secondary-container": "#dce3eb",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "primary-container": "#24a1de",
+                    "surface-variant": "#e1e2e6",
+                    "primary": "#00658f",
+                    "on-secondary-fixed-variant": "#40484e",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#bec8d1",
+                    "on-primary-fixed": "#001e2e",
+                    "surface-container-low": "#f2f3f7",
+                    "background": "#f8f9fd",
+                    "tertiary-fixed": "#ffddb7",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "on-secondary-container": "#5e656c",
+                    "inverse-surface": "#2e3134",
+                    "primary-fixed": "#c8e6ff",
+                    "outline": "#6f7881",
+                    "inverse-on-surface": "#eff1f5",
+                    "on-surface-variant": "#3e4850",
+                    "tertiary-container": "#d18812",
+                    "surface-container": "#edeef2",
+                    "on-secondary-fixed": "#151c22",
+                    "on-background": "#191c1f",
+                    "surface-container-highest": "#e1e2e6",
+                    "on-tertiary-fixed": "#2a1700",
+                    "secondary-fixed-dim": "#c0c7cf",
+                    "surface-tint": "#00658f",
+                    "on-primary-fixed-variant": "#004c6d"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "page-margin": "16px",
+                    "stack-gap-sm": "8px",
+                    "stack-gap-lg": "24px",
+                    "container-padding": "20px",
+                    "stack-gap-md": "16px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Inter"],
+                    "display-currency": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.5px", "fontWeight": "700"}],
+                    "display-currency": ["40px", {"lineHeight": "48px", "letterSpacing": "-1px", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["22px", {"lineHeight": "28px", "fontWeight": "700"}],
+                    "body-lg": ["17px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-md": ["15px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #f2f3f7; /* Safe zone background */
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #d9dade;
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-surface overflow-hidden h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="w-full sticky top-0 z-50 bg-surface dark:bg-background flex justify-between items-center px-page-margin h-14 shrink-0 shadow-[0px_4px_12px_rgba(0,0,0,0.02)]">
+<div class="flex items-center gap-3">
+<button class="active:scale-95 transition-transform hover:opacity-80 flex items-center justify-center w-10 h-10 -ml-2">
+<span class="material-symbols-outlined text-primary" data-icon="chevron_left">chevron_left</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-primary">Ommaviy oferta</h1>
+</div>
+<div class="flex items-center">
+<span class="font-label-caps text-label-caps text-outline bg-surface-container-high px-2 py-1 rounded-lg">v2.0</span>
+</div>
+</header>
+<!-- Content Area -->
+<main class="flex-1 overflow-y-auto custom-scrollbar px-page-margin pt-stack-gap-md pb-stack-gap-lg">
+<!-- Header Info Card -->
+<div class="mb-stack-gap-md px-2">
+<p class="font-body-md text-outline">Kuchga kirish sanasi:</p>
+<p class="font-headline-md text-on-surface">2026-yil 1-yanvar</p>
+</div>
+<!-- Document Canvas -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_12px_rgba(0,0,0,0.05)] p-container-padding space-y-stack-gap-lg">
+<section>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">1. Umumiy qoidalar</h2>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                    Mazkur Ommaviy oferta "StarShop" platformasidan foydalanish bo'yicha huquqiy kelishuv hisoblanadi. Xizmatlardan foydalanishni boshlash orqali foydalanuvchi ushbu shartlarga to'liq va so'zsiz rozilik bildiradi.
+                </p>
+</section>
+<section>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">2. Xizmatlar</h2>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                    Platforma foydalanuvchilarga tovarlar va xizmatlarni sotib olish, shuningdek, moliyaviy tranzaksiyalarni amalga oshirish imkoniyatini beradi. Barcha xizmatlar O'zbekiston Respublikasi qonunchiligiga muvofiq ko'rsatiladi.
+                </p>
+</section>
+<section>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">3. To'lov shartlari</h2>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                    To'lovlar milliy valyuta — so'mda (UZS) amalga oshiriladi. Tranzaksiyalar xavfsizligi zamonaviy shifrlash protokollari orqali ta'minlanadi. To'lov komissiyalari platformada ko'rsatilgan stavkalarga muvofiq hisoblanadi.
+                </p>
+</section>
+<section>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">4. Foydalanuvchi majburiyatlari</h2>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                    Foydalanuvchi o'z shaxsiy ma'lumotlarining to'g'riligi va login-parol maxfiyligini ta'minlash uchun javobgardir. Noqonuniy maqsadlarda platformadan foydalanish qat'iyan man etiladi.
+                </p>
+</section>
+<section>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">5. Maxfiylik siyosati</h2>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                    Biz foydalanuvchilarning shaxsiy ma'lumotlarini himoya qilishni ustuvor vazifa deb bilamiz. Ma'lumotlar uchinchi shaxslarga faqat qonunda belgilangan tartibda taqdim etilishi mumkin.
+                </p>
+</section>
+<section>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">6. Shartnomani bekor qilish</h2>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                    Tomonlar istalgan vaqtda ushbu kelishuvni bir tomonlama tartibda bekor qilish huquqiga ega. Bunda foydalanuvchi o'zining barcha qarzdorliklarini to'liq uzishi lozim.
+                </p>
+</section>
+<section>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">7. Javobgarlikni cheklash</h2>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                    "StarShop" uchinchi shaxslarning xizmatlaridagi (masalan, internet provayder yoki bank tizimlari) uzilishlar uchun javobgarlikni o'z zimmasiga olmaydi.
+                </p>
+</section>
+<section>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">8. Nizolarni hal qilish</h2>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                    Kelishmovchiliklar muzokaralar yo'li bilan hal etiladi. Kelishuvga erishilmagan taqdirda, nizo O'zbekiston Respublikasi sudlarida ko'rib chiqiladi.
+                </p>
+</section>
+<section>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">9. Intellektual mulk</h2>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                    Platformadagi barcha kontent, logotiplar va dasturiy ta'minot "StarShop"ning intellektual mulki hisoblanadi va mualliflik huquqi bilan himoyalangan.
+                </p>
+</section>
+<section>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">10. Yakuniy qoidalar</h2>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                    Ma'muriyat mazkur ofertaga istalgan vaqtda o'zgartirish kiritish huquqini saqlab qoladi. O'zgarishlar e'lon qilingan vaqtdan boshlab kuchga kiradi.
+                </p>
+</section>
+</div>
+<!-- Contact Support Card -->
+<div class="mt-stack-gap-lg bg-surface-container-low rounded-xl p-container-padding">
+<h3 class="font-headline-md text-on-surface mb-stack-gap-sm">Bog'lanish</h3>
+<p class="font-body-md text-on-surface-variant mb-4">Savollaringiz yoki takliflaringiz bo'lsa, biz bilan bog'laning:</p>
+<div class="space-y-3">
+<a class="flex items-center gap-4 bg-surface-container-lowest p-3 rounded-lg active:scale-[0.98] transition-transform" href="#">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="support_agent">support_agent</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-outline">Qo'llab-quvvatlash</p>
+<p class="font-body-lg text-primary font-semibold">@starshop_support</p>
+</div>
+</a>
+<a class="flex items-center gap-4 bg-surface-container-lowest p-3 rounded-lg active:scale-[0.98] transition-transform" href="#">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" data-icon="campaign">campaign</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-outline">Rasmiy kanal</p>
+<p class="font-body-lg text-tertiary font-semibold">@starshop_news</p>
+</div>
+</a>
+</div>
+</div>
+<!-- Footer Spacer -->
+<div class="h-10"></div>
+</main>
+<script>
+        // Simple micro-interaction for sections
+        document.querySelectorAll('section').forEach(section => {
+            section.addEventListener('click', () => {
+                section.style.transition = 'background-color 0.3s ease';
+                section.classList.add('bg-surface-bright');
+                setTimeout(() => {
+                    section.classList.remove('bg-surface-bright');
+                }, 300);
+            });
+        });
+
+        // Pull to refresh effect emulation
+        let startY;
+        const main = document.querySelector('main');
+        main.addEventListener('touchstart', (e) => {
+            startY = e.touches[0].pageY;
+        });
+
+        main.addEventListener('touchmove', (e) => {
+            const y = e.touches[0].pageY;
+            if (main.scrollTop === 0 && y > startY) {
+                // Potential pull to refresh visual trigger
+            }
+        });
+    </script>
+</body></html>
